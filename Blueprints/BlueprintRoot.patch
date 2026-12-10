@@ -3,18 +3,18 @@
     "m_CareerPaths": [
       {
         "PatchType": "Insert",
+        "NewElement": "!bp_f780d0e134514e929102901569d5121d",
+        "InsertAfterTarget": "!bp_21b0fc8cfbe940ecbef0114d5d27b44a"
+      },
+      {
+        "PatchType": "Insert",
         "NewElement": "!bp_c545e11616a8467eafc6d140542aa756",
         "InsertAfterTarget": "!bp_f95e3d9a049345ec918926f092ec67e2"
       },
       {
         "PatchType": "Insert",
         "NewElement": "!bp_116969e5e97644fc87b89cb061c13ecf",
-        "InsertAfterTarget": "!bp_c545e11616a8467eafc6d140542aa756"
-      },
-      {
-        "PatchType": "Insert",
-        "NewElement": "!bp_f780d0e134514e929102901569d5121d",
-        "InsertAfterTarget": "!bp_116969e5e97644fc87b89cb061c13ecf"
+        "InsertAfterTarget": "!bp_0c0b6f27111c43028e7d2a63da34cccd"
       }
     ]
   }

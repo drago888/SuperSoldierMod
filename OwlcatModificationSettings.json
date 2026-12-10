@@ -13,26 +13,6 @@
       "PatchType": 2
     },
     {
-      "Guid": "bcefe9c41c7841c9a99b1dbac1793025",
-      "Filename": "AscensionCareerPath.patch",
-      "PatchType": 2
-    },
-    {
-      "Guid": "6f276e8a8e2c4a548504ae39d2a7f22a",
-      "Filename": "Hunter_CareerPath.patch",
-      "PatchType": 2
-    },
-    {
-      "Guid": "604fa184d7d944c8ae5965f9700782b5",
-      "Filename": "TacticianCareerPath.patch",
-      "PatchType": 2
-    },
-    {
-      "Guid": "651684417def4c258c72ba91f481b817",
-      "Filename": "VeteranCareerPath.patch",
-      "PatchType": 2
-    },
-    {
       "Guid": "45181a40472441a8904a5282f83693f4",
       "Filename": "CustomCharacterChargenPath.patch",
       "PatchType": 2
@@ -65,6 +45,26 @@
     {
       "Guid": "1793b8c1fd824805908bee8ed0e95041",
       "Filename": "SwordClassFrigatePlayer_Starship.patch",
+      "PatchType": 2
+    },
+    {
+      "Guid": "bcefe9c41c7841c9a99b1dbac1793025",
+      "Filename": "AscensionCareerPath.patch",
+      "PatchType": 2
+    },
+    {
+      "Guid": "651684417def4c258c72ba91f481b817",
+      "Filename": "VeteranCareerPath.patch",
+      "PatchType": 2
+    },
+    {
+      "Guid": "604fa184d7d944c8ae5965f9700782b5",
+      "Filename": "TacticianCareerPath.patch",
+      "PatchType": 2
+    },
+    {
+      "Guid": "6f276e8a8e2c4a548504ae39d2a7f22a",
+      "Filename": "Hunter_CareerPath.patch",
       "PatchType": 2
     }
   ]
